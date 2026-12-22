@@ -230,6 +230,7 @@ Use module-specific interfaces and the live configuration. Preserve integer prec
 
 Describe the effect of changes on contract state and permissions. Include tests for successful execution and relevant failure paths, then run `forge build` and `forge test` before submitting a pull request.
 
+Questions about these contracts: info@iqosys.com.
 
 ## License
 
